@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/11/2026 02:20",
+  "atualizado_em": "30/11/2026 23:50",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
@@ -38,7 +38,7 @@
       "cidade_base": "Cascavel",
       "distancia_toledo_km": 38.5,
       "status_inscricao": "Aberta",
-      "inscricoes_ate": "30/11 a 29/12/2026",
+      "inscricoes_ate": "29/12/2026",
       "data_fim_iso": "2026-12-29",
       "salario_ate": "14.318,45",
       "salario_num": 14318.45,
