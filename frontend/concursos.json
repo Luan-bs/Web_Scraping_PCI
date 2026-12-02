@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "30/11/2026 23:50",
+  "atualizado_em": "02/12/2026 08:22",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
     "lon": -53.7412
   },
-  "total": 3,
+  "total": 4,
   "concursos": [
     {
       "orgao": "APS - Associação das Pioneiras Sociais",
@@ -67,6 +67,26 @@
         "Profissional em TI (1 vaga)"
       ],
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmital-pr-abre-concurso-publico-com-salarios-de-ate-22836"
+    },
+    {
+      "orgao": "Câmara de Paranaguá",
+      "titulo": "Câmara de Paranaguá - PR abre concurso público com 20 vagas efetivas",
+      "escopo": "PR",
+      "uf": "PR",
+      "cidade_base": "Paranaguá",
+      "distancia_toledo_km": 532.7,
+      "status_inscricao": "Abre em breve",
+      "inscricoes_ate": "06/12/2026 a 06/01/2027",
+      "data_fim_iso": "2027-01-06",
+      "salario_ate": "10.055,18",
+      "salario_num": 10055.18,
+      "escolaridade": "Médio / Técnico / Superior",
+      "detalhes": "20 vagas até R$ 10.055,18 | Vários Cargos | Médio / Técnico / Superior",
+      "cargos_ti": [
+        "Técnico em Informática (1 vaga e cadastro reserva)",
+        "Analista de Tecnologia da Informação (1 vaga e cadastro reserva)"
+      ],
+      "link": "https://www.pciconcursos.com.br/noticias/camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas"
     }
   ]
 }
