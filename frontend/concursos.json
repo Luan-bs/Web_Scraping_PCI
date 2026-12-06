@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "06/12/2026 01:58",
+  "atualizado_em": "06/12/2026 18:58",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
@@ -95,7 +95,7 @@
       "cidade_base": "Paranaguá",
       "distancia_toledo_km": 532.7,
       "status_inscricao": "Aberta",
-      "inscricoes_ate": "06/12/2026 a 06/01/2027",
+      "inscricoes_ate": "06/01/2027",
       "data_fim_iso": "2027-01-06",
       "salario_ate": "10.055,18",
       "salario_num": 10055.18,
