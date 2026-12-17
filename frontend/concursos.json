@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "17/12/2026 01:40",
+  "atualizado_em": "17/12/2026 17:00",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
     "lon": -53.7412
   },
-  "total": 5,
+  "total": 6,
   "concursos": [
     {
       "orgao": "APS - Associação das Pioneiras Sociais",
@@ -67,6 +67,27 @@
         "Profissional em TI (1 vaga)"
       ],
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmital-pr-abre-concurso-publico-com-salarios-de-ate-22836"
+    },
+    {
+      "orgao": "UEM - Universidade Estadual de Maringá",
+      "titulo": "UEM - PR abre concurso público com 60 vagas em diferentes áreas profissionais",
+      "escopo": "PR",
+      "uf": "PR",
+      "cidade_base": "Maringá",
+      "distancia_toledo_km": 233.9,
+      "status_inscricao": "Abre em breve",
+      "inscricoes_ate": "12/02 a 04/03/2027",
+      "data_fim_iso": "2027-03-04",
+      "salario_ate": "7.997,72",
+      "salario_num": 7997.72,
+      "escolaridade": "Médio / Técnico / Superior",
+      "detalhes": "60 vagas até R$ 7.997,72 | Vários Cargos | Médio / Técnico / Superior",
+      "cargos_ti": [
+        "Técnico em Informática (Cianorte) (1 vaga)",
+        "Técnico em Informática (Maringá) (4 vagas)",
+        "Técnico em Informática (Goioerê) (1 vaga)"
+      ],
+      "link": "https://www.pciconcursos.com.br/noticias/uem-pr-abre-concurso-publico-com-60-vagas-em-diferentes-areas-profissionais"
     },
     {
       "orgao": "Prefeitura do Município de Pinhais",
