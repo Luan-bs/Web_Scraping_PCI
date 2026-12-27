@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "27/12/2026 00:18",
+  "atualizado_em": "27/12/2026 17:12",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
     "lon": -53.7412
   },
-  "total": 4,
+  "total": 5,
   "concursos": [
     {
       "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
@@ -65,6 +65,25 @@
         "Técnico em Informática (Goioerê) (1 vaga)"
       ],
       "link": "https://www.pciconcursos.com.br/noticias/uem-pr-abre-concurso-publico-com-60-vagas-em-diferentes-areas-profissionais"
+    },
+    {
+      "orgao": "Prefeitura do Município de Pinhais",
+      "titulo": "Prefeitura de Pinhais - PR abre três novos concursos públicos com salários iniciais de até R$ 21 mil",
+      "escopo": "PR",
+      "uf": "PR",
+      "cidade_base": "Pinhais",
+      "distancia_toledo_km": 465.0,
+      "status_inscricao": "Aberta",
+      "inscricoes_ate": "07/01/2027",
+      "data_fim_iso": "2027-01-07",
+      "salario_ate": "21.415,26",
+      "salario_num": 21415.26,
+      "escolaridade": "Fundamental / Médio / Técnico / Superior",
+      "detalhes": "47 vagas até R$ 21.415,26 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
+      "cargos_ti": [
+        "Técnico em Informática (1 vaga)"
+      ],
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil"
     },
     {
       "orgao": "Câmara de Paranaguá",
