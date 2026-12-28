@@ -1,12 +1,50 @@
 {
-  "atualizado_em": "28/12/2026 00:27",
+  "atualizado_em": "28/12/2026 21:16",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
     "lon": -53.7412
   },
-  "total": 4,
+  "total": 6,
   "concursos": [
+    {
+      "orgao": "ANPD - Agência Nacional de Proteção de Dados",
+      "titulo": "ANPD abre concurso com 50 vagas de especialista e salário de R$ 17.726,42",
+      "escopo": "NACIONAL",
+      "uf": "BR",
+      "cidade_base": "Nacional (Prova no PR / Capitais)",
+      "distancia_toledo_km": null,
+      "status_inscricao": "Aberta",
+      "inscricoes_ate": "25/01/2027",
+      "data_fim_iso": "2027-01-25",
+      "salario_ate": "17.726,42",
+      "salario_num": 17726.42,
+      "escolaridade": "Superior",
+      "detalhes": "50 vagas até R$ 17.726,42 | Especialista em Regulação de Proteção de Dados | Superior",
+      "cargos_ti": [
+        "Especialista em Regulação de Proteção de Dados, formação em Tecnologia da Informação (5 vagas)"
+      ],
+      "link": "https://www.pciconcursos.com.br/noticias/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726"
+    },
+    {
+      "orgao": "BCB - Banco Central do Brasil",
+      "titulo": "Banco Central do Brasil abre concurso com 50 vagas para Técnico",
+      "escopo": "NACIONAL",
+      "uf": "BR",
+      "cidade_base": "Nacional (Prova no PR / Capitais)",
+      "distancia_toledo_km": null,
+      "status_inscricao": "Abre em breve",
+      "inscricoes_ate": "04/01 a 04/02/2027",
+      "data_fim_iso": "2027-02-04",
+      "salario_ate": "8.300,00",
+      "salario_num": 8300.0,
+      "escolaridade": "Ensino Médio",
+      "detalhes": "50 vagas até R$ 8.300,00 | Técnico do Banco Central do Brasil | Ensino Médio",
+      "cargos_ti": [
+        "Técnico do Banco Central do Brasil, área de Suporte Técnico Administrativo (50 vagas)"
+      ],
+      "link": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico"
+    },
     {
       "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
       "titulo": "CRO-PR abre concurso público com 12 vagas e salários de até R$ 14.318,45",
