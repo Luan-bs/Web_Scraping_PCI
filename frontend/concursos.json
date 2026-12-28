@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "27/12/2026 17:12",
+  "atualizado_em": "28/12/2026 00:27",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
     "lon": -53.7412
   },
-  "total": 5,
+  "total": 4,
   "concursos": [
     {
       "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
@@ -25,25 +25,6 @@
         "Técnico em Informática (1 vaga)"
       ],
       "link": "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318"
-    },
-    {
-      "orgao": "Prefeitura de Palmital",
-      "titulo": "Prefeitura de Palmital - PR abre concurso público com salários de até R$ 22.836,51",
-      "escopo": "PR",
-      "uf": "PR",
-      "cidade_base": "Palmital",
-      "distancia_toledo_km": 156.3,
-      "status_inscricao": "Aberta",
-      "inscricoes_ate": "27/12/2026",
-      "data_fim_iso": "2026-12-27",
-      "salario_ate": "22.836,51",
-      "salario_num": 22836.51,
-      "escolaridade": "Fundamental / Médio / Técnico / Superior",
-      "detalhes": "126 vagas até R$ 22.836,51 | Vários Cargos | Fundamental / Médio / Técnico / Superior",
-      "cargos_ti": [
-        "Profissional em TI (1 vaga)"
-      ],
-      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmital-pr-abre-concurso-publico-com-salarios-de-ate-22836"
     },
     {
       "orgao": "UEM - Universidade Estadual de Maringá",
