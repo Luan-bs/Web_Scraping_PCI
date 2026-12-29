@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "28/12/2026 21:16",
+  "atualizado_em": "29/12/2026 18:26",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
     "lon": -53.7412
   },
-  "total": 6,
+  "total": 8,
   "concursos": [
     {
       "orgao": "ANPD - Agência Nacional de Proteção de Dados",
@@ -63,6 +63,44 @@
         "Técnico em Informática (1 vaga)"
       ],
       "link": "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318"
+    },
+    {
+      "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
+      "titulo": "CRO-PR prorroga inscrições de concurso público com 12 vagas e salários de até R$ 14.318,45",
+      "escopo": "PR",
+      "uf": "PR",
+      "cidade_base": "Cascavel",
+      "distancia_toledo_km": 38.5,
+      "status_inscricao": "Aberta",
+      "inscricoes_ate": "Prorrogado até 14/01/2027",
+      "data_fim_iso": "2027-01-14",
+      "salario_ate": "14.318,45",
+      "salario_num": 14318.45,
+      "escolaridade": "Médio / Superior",
+      "detalhes": "12 vagas até R$ 14.318,45 | Vários Cargos | Médio / Superior",
+      "cargos_ti": [
+        "Técnico em Informática (1 vaga)"
+      ],
+      "link": "https://www.pciconcursos.com.br/noticias/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318"
+    },
+    {
+      "orgao": "Prefeitura de Mandaguaçu",
+      "titulo": "Prefeitura de Mandaguaçu - PR abre concurso público para todos os níveis de escolaridade",
+      "escopo": "PR",
+      "uf": "PR",
+      "cidade_base": "Mandaguaçu",
+      "distancia_toledo_km": 226.9,
+      "status_inscricao": "Aberta",
+      "inscricoes_ate": "27/01/2027",
+      "data_fim_iso": "2027-01-27",
+      "salario_ate": "9.354,62",
+      "salario_num": 9354.62,
+      "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
+      "detalhes": "49 vagas até R$ 9.354,62 | Vários Cargos | Fundamental Incompleto / Médio / Técnico / Superior",
+      "cargos_ti": [
+        "Técnico/Instrutor de Informática (1 vaga)"
+      ],
+      "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade"
     },
     {
       "orgao": "UEM - Universidade Estadual de Maringá",
