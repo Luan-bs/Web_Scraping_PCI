@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "29/12/2026 18:26",
+  "atualizado_em": "30/12/2026 01:44",
   "cidade_referencia": "Toledo - PR",
   "coordenadas_referencia": {
     "lat": -24.7246,
     "lon": -53.7412
   },
-  "total": 8,
+  "total": 7,
   "concursos": [
     {
       "orgao": "ANPD - Agência Nacional de Proteção de Dados",
@@ -44,25 +44,6 @@
         "Técnico do Banco Central do Brasil, área de Suporte Técnico Administrativo (50 vagas)"
       ],
       "link": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico"
-    },
-    {
-      "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
-      "titulo": "CRO-PR abre concurso público com 12 vagas e salários de até R$ 14.318,45",
-      "escopo": "PR",
-      "uf": "PR",
-      "cidade_base": "Cascavel",
-      "distancia_toledo_km": 38.5,
-      "status_inscricao": "Aberta",
-      "inscricoes_ate": "29/12/2026",
-      "data_fim_iso": "2026-12-29",
-      "salario_ate": "14.318,45",
-      "salario_num": 14318.45,
-      "escolaridade": "Médio / Superior",
-      "detalhes": "12 vagas até R$ 14.318,45 | Vários Cargos | Médio / Superior",
-      "cargos_ti": [
-        "Técnico em Informática (1 vaga)"
-      ],
-      "link": "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318"
     },
     {
       "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
